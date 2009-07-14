@@ -21,7 +21,7 @@
     <string name="background_data_summary">"Aktivera användning av bakgrundsdata"</string>
     <string name="background_data_dialog_title">"Obs!"</string>
     <string name="background_data_dialog_message">"Om du inaktiverar bakgrundsdata sparar du batteri och minskar dataanvändning. Vissa program kanske fortfarande använder anslutningen för bakgrundsdata."</string>
-    <string name="sync_automatically">"Automatisk synkronisering"</string>
+    <string name="sync_automatically">"Automatisk synkron."</string>
     <string name="sync_automatically_summary">"Synkronisera data automatiskt"</string>
     <string name="sync_menu_sync_now">"Synkronisera nu"</string>
     <string name="sync_menu_sync_cancel">"Avbryt synkronisering"</string>

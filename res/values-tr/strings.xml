@@ -22,7 +22,7 @@
     <string name="background_data_dialog_title">"Dikkat"</string>
     <string name="background_data_dialog_message">"Arka plan verilerini devre dışı bırakmak pilden tasarruf sağlar ve veri kullanımını düşürür. Bazı uygulamalar yine de arka plan veri bağlantısını kullanabilir."</string>
     <string name="sync_automatically">"Otomatik senk."</string>
-    <string name="sync_automatically_summary">"Verileri otomatik olarak senk. et"</string>
+    <string name="sync_automatically_summary">"Verileri otomatik olarak senkronize et"</string>
     <string name="sync_menu_sync_now">"Şimdi senk. et"</string>
     <string name="sync_menu_sync_cancel">"Senkronizasyonu iptal et"</string>
     <string name="sync_one_time_sync">"Şimdi senkronize etmek için seçin<xliff:g id="LAST_SYNC_TIME">

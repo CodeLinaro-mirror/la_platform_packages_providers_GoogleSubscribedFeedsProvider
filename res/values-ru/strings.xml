@@ -35,7 +35,7 @@
     <string name="sync_undo_deletes">"Отменить удаления."</string>
     <string name="sync_do_nothing">"Ничего не делать сейчас."</string>
     <string name="sync_is_failing">"Проблемы с синхронизацией. Скоро все снова будет работать."</string>
-    <string name="sync_plug"><font fgcolor="#ffffffff">"Добро пожаловать в Google Sync!"</font>" "\n"Подход Google к синхронизации данных, позволяющий получить данные о контактах, встречах и многом другом, где бы вы ни были."</string>
+    <string name="sync_plug"><font fgcolor="#ffffffff">"Добро пожаловать в Google Sync!"</font>" "\n"Подход Google к синхронизации данных, помогает получить информацию о контактах, встречах и многом другом, где бы вы ни были."</string>
     <string name="header_application_sync_settings">"Настройки синхронизации приложения"</string>
     <string name="header_general_sync_settings">"Общие настройки синхронизации"</string>
 </resources>
