@@ -25,7 +25,7 @@
     <string name="sync_automatically_summary">"自动同步数据"</string>
     <string name="sync_menu_sync_now">"立即同步"</string>
     <string name="sync_menu_sync_cancel">"取消同步"</string>
-    <string name="sync_one_time_sync">"选择立即同步<xliff:g id="LAST_SYNC_TIME">
+    <string name="sync_one_time_sync">"选择此程序立即开始同步<xliff:g id="LAST_SYNC_TIME">
 %1$s</xliff:g>"</string>
     <string name="sync_gmail">"Gmail"</string>
     <string name="sync_calendar">"日历"</string>

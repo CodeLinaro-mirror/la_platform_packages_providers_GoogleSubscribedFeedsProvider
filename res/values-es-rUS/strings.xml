@@ -21,7 +21,7 @@
     <string name="background_data_summary">"Activar el uso de datos de fondo"</string>
     <string name="background_data_dialog_title">"Atención"</string>
     <string name="background_data_dialog_message">"Al desactivar los datos de fondo, se ahorra batería y se reduce el uso de los datos. Algunas aplicaciones incluso pueden utilizar una conexión de datos de fondo."</string>
-    <string name="sync_automatically">"Sincronización automática"</string>
+    <string name="sync_automatically">"Sincroniz. automática"</string>
     <string name="sync_automatically_summary">"Datos sincronizados automáticamente"</string>
     <string name="sync_menu_sync_now">"Sincronizar ahora"</string>
     <string name="sync_menu_sync_cancel">"Cancelar sincronización"</string>
@@ -36,6 +36,6 @@
     <string name="sync_do_nothing">"No hagas nada por el momento."</string>
     <string name="sync_is_failing">"En este momento la sincronización experimenta problemas. Volverá en breve."</string>
     <string name="sync_plug"><font fgcolor="#ffffffff">"¡Bienvenido a\nGoogle Sync!"</font>" "\n"Un método de Google que sincroniza datos para permitir el acceso a tus contactos, citas y mucho más desde cualquier lugar en donde estés."</string>
-    <string name="header_application_sync_settings">"Configuración de sincronización de la aplicación"</string>
+    <string name="header_application_sync_settings">"Config. de sincroniz. de la aplic."</string>
     <string name="header_general_sync_settings">"Configuración de sincronización general"</string>
 </resources>

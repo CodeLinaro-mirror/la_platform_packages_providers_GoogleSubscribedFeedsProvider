@@ -21,7 +21,7 @@
     <string name="background_data_summary">"Aktiver baggrundsdatabrug"</string>
     <string name="background_data_dialog_title">"Bemærk"</string>
     <string name="background_data_dialog_message">"Deaktivering af baggrundsdata sparer på batteriet og mindsker databrug. Nogle programmer kan muligvis stadig bruge baggrundsdataforbindelsen."</string>
-    <string name="sync_automatically">"Automatisk synkronisering"</string>
+    <string name="sync_automatically">"Autom. synkronisering"</string>
     <string name="sync_automatically_summary">"Synkroniser automatisk data"</string>
     <string name="sync_menu_sync_now">"Synkroniser nu"</string>
     <string name="sync_menu_sync_cancel">"Annuller synkronisering"</string>
@@ -29,13 +29,13 @@
 %1$s</xliff:g>"</string>
     <string name="sync_gmail">"Gmail"</string>
     <string name="sync_calendar">"Kalender"</string>
-    <string name="sync_contacts">"Kontaktpersoner"</string>
+    <string name="sync_contacts">"Kontakter"</string>
     <string name="sync_too_many_deletes_desc">"Der er <xliff:g id="NUMBER_OF_DELETED_ITEMS">%1$d</xliff:g> slettede elementer for <xliff:g id="TYPE_OF_SYNC">%2$s</xliff:g>, konto <xliff:g id="ACCOUNT_NAME">%3$s</xliff:g>. Hvad ønsker du at gøre?"</string>
     <string name="sync_really_delete">"Slet elementerne."</string>
     <string name="sync_undo_deletes">"Fortryd sletningerne."</string>
     <string name="sync_do_nothing">"Gør ikke noget lige nu."</string>
     <string name="sync_is_failing">"Der er problemer med synkronisering i øjeblikket. Det vender snart tilbage."</string>
-    <string name="sync_plug"><font fgcolor="#ffffffff">"Velkommen til Google\nSync!"</font>" "\n"En tilgang til synkronisering af data fra Google, hvilket lader dig få adgang til dine kontaktpersoner, aftaler og mere, uanset hvor du er."</string>
+    <string name="sync_plug"><font fgcolor="#ffffffff">"Velkommen til Google Sync!"</font>" "\n"En tilgang til synkronisering af data fra Google, hvilket lader dig få adgang til dine kontakter, aftaler og mere, uanset hvor du er."</string>
     <string name="header_application_sync_settings">"Indstillinger for programsynkronisering"</string>
     <string name="header_general_sync_settings">"Generelle synkroniseringsindstillinger"</string>
 </resources>

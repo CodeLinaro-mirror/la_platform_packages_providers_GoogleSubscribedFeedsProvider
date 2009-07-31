@@ -20,7 +20,7 @@
     <string name="background_data">"Δεδομένα φόντου"</string>
     <string name="background_data_summary">"Ενεργοποίηση χρήσης δεδομένων φόντου"</string>
     <string name="background_data_dialog_title">"Προσοχή"</string>
-    <string name="background_data_dialog_message">"Η απενεργοποίηση δεδομένων φόντου εξοικονομεί ενέργεια μπαταρίας και μειώνει τη χρήση δεδομένων. Ορισμένες εφαρμογές ενδέχεται να συνεχίσουν να χρησιμοποιούν την σύνδεση δεδομένων φόντου."</string>
+    <string name="background_data_dialog_message">"Η απενεργοποίηση δεδομένων φόντου εξοικονομεί ενέργεια μπαταρίας και μειώνει τη χρήση δεδομένων. Ορισμένες εφαρμογές ενδέχεται να συνεχίσουν να χρησιμοποιούν τη σύνδεση δεδομένων φόντου."</string>
     <string name="sync_automatically">"Αυτόματος συγχρονισμός"</string>
     <string name="sync_automatically_summary">"Αυτόματος συγχρονισμός δεδομένων"</string>
     <string name="sync_menu_sync_now">"Να γίνει συγχρονισμός τώρα"</string>
